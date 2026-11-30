@@ -1,0 +1,45 @@
+# Verkleinert Tierfotos automatisch, sobald neue Fotos auf main landen
+# (z. B. über Pages CMS hochgeladen). Danach wird die Website neu veröffentlicht.
+name: Tierfotos verkleinern
+
+on:
+  push:
+    branches: [main]
+    paths: ['assets/tiere/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: tierfotos
+  cancel-in-progress: false
+
+jobs:
+  verkleinern:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pillow installieren
+        run: pip install --quiet "Pillow>=11,<13"
+
+      - name: Große Fotos verkleinern
+        run: python3 .github/scripts/tierfotos.py assets/tiere
+
+      - name: Verkleinerte Fotos speichern und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Keine Fotos zu verkleinern."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Tierfotos automatisch verkleinern"
+          git pull --rebase
+          git push
+          # Pushes dieses Workflows lösen keinen neuen Pages-Build aus, daher explizit anstoßen
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

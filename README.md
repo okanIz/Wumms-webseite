@@ -21,6 +21,8 @@ Anmeldelink an.
 | `assets/tiere/`         | Fotos der Tierprofile                    | Tierfotos       |
 
 Was im CMS bearbeitet werden kann, steht in `.pages.yml`.
+Hochgeladene Fotos werden von der GitHub Action `.github/workflows/tierfotos.yml`
+automatisch auf höchstens 1200 px verkleinert (Dateiname bleibt gleich).
 Welcher Text aus `texte.json` an welcher Stelle erscheint, steht in
 `assets/redaktion-config.js`.
 
