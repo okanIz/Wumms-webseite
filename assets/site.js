@@ -14,7 +14,9 @@ const byId = id => records.find(a => a.id === id);
 const feedback = '<p class="feedback" role="status" aria-live="polite"></p>';
 function imageUrl(source) {
   if (/^data:image\/(jpeg|png|webp);base64,[a-z\d+/=]+$/i.test(source)) return source;
-  if (/^assets\/[\w-]+\.webp$/.test(source)) return new URL(source.slice(7), assetRoot).href;
+  const path = String(source ?? '').replace(/^\//, '');
+  // Fotos aus dem Redaktionssystem liegen unter assets/tiere/ (jpg, png oder webp).
+  if (/^assets\/(tiere\/)?[\w-]+([ .][\w-]+)*\.(webp|jpe?g|png)$/i.test(path)) return new URL(path.slice(7), assetRoot).href;
   return new URL('pfote.svg',assetRoot).href;
 }
 function photo(animal, className = '') {

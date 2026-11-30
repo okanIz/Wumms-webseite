@@ -1,1 +1,28 @@
-window.wumiTextfelder={"text:index-einleitung": ["index", ".hero-copy>p"], "text:verein-einleitung": ["verein", ".reading-head>p:last-child"], "text:verein-anfang-1": ["verein", "#anfang>div>p:nth-of-type(1)"], "text:verein-versorgung-1": ["verein", "#versorgung>div>p:nth-of-type(1)"], "text:verein-team-1": ["verein", "#team>div>p:nth-of-type(1)"], "text:verein-berichte-1": ["verein", "#berichte>div>p:nth-of-type(1)"], "text:mithelfen-einleitung": ["mithelfen", ".reading-head>p:last-child"], "text:mithelfen-patenschaft-1": ["mithelfen", "#patenschaft>div>p:nth-of-type(1)"], "text:mithelfen-spenden-1": ["mithelfen", "#spenden>div>p:nth-of-type(1)"], "text:mithelfen-pflegestelle-1": ["mithelfen", "#pflegestelle>div>p:nth-of-type(1)"], "text:mithelfen-pflegestelle-2": ["mithelfen", "#pflegestelle>div>p:nth-of-type(2)"], "text:mithelfen-sachspenden-1": ["mithelfen", "#sachspenden>div>p:nth-of-type(1)"], "text:mithelfen-mitgliedschaft-1": ["mithelfen", "#mitgliedschaft>div>p:nth-of-type(1)"], "text:mithelfen-flohmarkt-1": ["mithelfen", "#flohmarkt>div>p:nth-of-type(1)"], "text:mithelfen-vor-ort-1": ["mithelfen", "#vor-ort>div>p:nth-of-type(1)"], "text:fragen-einleitung": ["fragen", ".reading-head>p:last-child"], "text:datennutzung-1": ["datennutzung", "#redaktion-1"], "text:datennutzung-2": ["datennutzung", "#redaktion-2"], "text:datennutzung-3": ["datennutzung", "#redaktion-3"], "text:datennutzung-4": ["datennutzung", "#redaktion-4"], "text:datennutzung-5": ["datennutzung", "#redaktion-5"], "text:datennutzung-6": ["datennutzung", "#redaktion-6"], "text:datennutzung-7": ["datennutzung", "#redaktion-7"]};
+// Welche Textstelle aus inhalte/texte.json wo auf welcher Seite eingesetzt wird.
+// Aufbau: Seite -> Feldname in texte.json -> CSS-Selektor des Absatzes.
+window.wumiTextfelder={
+ "index": {
+  "einleitung": ".hero-copy>p"
+ },
+ "verein": {
+  "einleitung": ".reading-head>p:last-child",
+  "anfang-1": "#anfang>div>p:nth-of-type(1)",
+  "versorgung-1": "#versorgung>div>p:nth-of-type(1)",
+  "team-1": "#team>div>p:nth-of-type(1)",
+  "berichte-1": "#berichte>div>p:nth-of-type(1)"
+ },
+ "mithelfen": {
+  "einleitung": ".reading-head>p:last-child",
+  "patenschaft-1": "#patenschaft>div>p:nth-of-type(1)",
+  "spenden-1": "#spenden>div>p:nth-of-type(1)",
+  "pflegestelle-1": "#pflegestelle>div>p:nth-of-type(1)",
+  "pflegestelle-2": "#pflegestelle>div>p:nth-of-type(2)",
+  "sachspenden-1": "#sachspenden>div>p:nth-of-type(1)",
+  "mitgliedschaft-1": "#mitgliedschaft>div>p:nth-of-type(1)",
+  "flohmarkt-1": "#flohmarkt>div>p:nth-of-type(1)",
+  "vor-ort-1": "#vor-ort>div>p:nth-of-type(1)"
+ },
+ "fragen": {
+  "einleitung": ".reading-head>p:last-child"
+ }
+};
