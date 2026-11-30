@@ -4,8 +4,13 @@
  const page = location.pathname.split('/').pop()?.replace(/\.html$/,'') || 'index';
  const animals = document.querySelector('#tierdaten');
  const news = document.querySelector('#aktuelles');
+ const textFields = window.wumiTextfelder || {};
+ // Nur Seiten mit redaktionell pflegbaren Inhalten fragen den Redaktionsserver ab.
+ const needsEditorialData = animals || news || Object.values(textFields).some(target => target[0] === page);
+ if(!needsEditorialData) return;
+ const timeout = typeof AbortSignal.timeout === 'function' ? AbortSignal.timeout(7000) : undefined;
  try{
-  const response=await fetch('https://wumis-redaktion.woollywaxwing32.chatgpt.site/api/public',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(7000)});
+  const response=await fetch('https://wumis-redaktion.woollywaxwing32.chatgpt.site/api/public',{cache:'no-store',credentials:'omit',signal:timeout});
   if(!response.ok)throw Error('Lesen fehlgeschlagen');
   const entries=await response.json();
   const pets=animals?new Map(JSON.parse(animals.textContent).map(a=>[a.id,a])):null;
@@ -14,7 +19,7 @@
     const key=entry.id.slice(5);if(entry.data===null)pets.delete(key);else pets.set(key,entry.data);
    }
    if(entry.kind==='text'&&entry.data){
-    const target=window.wumiTextfelder[entry.id];if(target?.[0]===page){
+    const target=textFields[entry.id];if(target?.[0]===page){
      const el=document.querySelector(target[1]);if(el)el.textContent=entry.data.body;
     }
    }
