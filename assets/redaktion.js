@@ -11,10 +11,11 @@
  const textFields = (window.wumiTextfelder || {})[page];
  // GitHub Pages speichert Dateien bis zu 10 Minuten zwischen; "no-cache" fragt
  // trotzdem nach einer neueren Version, damit Änderungen schnell sichtbar werden.
- const load = file => fetch(new URL(file, root), {cache:'no-cache'}).then(response => {
+ const fetchFile = file => fetch(new URL(file, root), {cache:'no-cache'}).then(response => {
   if(!response.ok) throw Error(file+' konnte nicht geladen werden');
-  return response.json();
+  return response;
  });
+ const load = file => fetchFile(file).then(response => response.json());
 
  const tasks = [];
  if(textFields) tasks.push(load('texte.json').then(texts => {
@@ -36,7 +37,13 @@
    news.hidden = false;
   }
  }));
- if(animals) tasks.push(load('tiere.json').then(list => {
+ if(animals) tasks.push(fetchFile('tiere.json').then(response => {
+  // Profilstand = Zeitpunkt der letzten Änderung an tiere.json (vom Server gemeldet)
+  const changed = new Date(response.headers.get('Last-Modified') || NaN);
+  const label = document.querySelector('#profilstand');
+  if(label && !isNaN(changed)) label.textContent = 'Profilstand: '+changed.toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric'})+'. ';
+  return response.json();
+ }).then(list => {
   if(!Array.isArray(list)) throw Error('tiere.json ist keine Liste');
   animals.textContent = JSON.stringify(list.filter(a => a && a.name));
  }).catch(error => {

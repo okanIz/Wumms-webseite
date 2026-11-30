@@ -74,7 +74,7 @@ content:
       - name: photo
         label: Foto
         type: image
-        description: 'Am besten im Querformat und nicht größer als ca. 1–2 MB.'
+        description: 'Am besten im Querformat. Große Handyfotos werden nach dem Speichern automatisch verkleinert.'
         options:
           media: tierfotos
       - name: pos
