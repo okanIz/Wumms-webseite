@@ -1,0 +1,156 @@
+# Konfiguration für Pages CMS (https://app.pagescms.org)
+# Hier steht, welche Inhalte der Website im Redaktionssystem bearbeitet werden können.
+# Redakteure brauchen keinen GitHub-Zugang: Sie werden in Pages CMS unter
+# "Collaborators" per E-Mail eingeladen. Anleitung: README.md
+
+media:
+  - name: tierfotos
+    label: Tierfotos
+    input: assets/tiere
+    output: assets/tiere
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+
+settings:
+  commit:
+    identity: user
+
+content:
+  - name: tiere
+    label: Tierprofile
+    icon: Dog
+    type: file
+    path: inhalte/tiere.json
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name} · {status}'
+    operations:
+      delete: false
+    fields:
+      - name: id
+        label: Kennung
+        type: string
+        required: true
+        description: 'Kurzer, eindeutiger Name für den Profillink, z. B. bruno oder lotta-2. Nur Kleinbuchstaben, Ziffern und Bindestriche. Bei bestehenden Tieren nicht mehr ändern, sonst funktionieren geteilte Links nicht mehr.'
+        pattern:
+          regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
+          message: 'Nur Kleinbuchstaben, Ziffern und Bindestriche, z. B. lotta-2'
+      - name: name
+        label: Name
+        type: string
+        required: true
+        options:
+          maxlength: 80
+      - name: species
+        label: Tierart
+        type: select
+        required: true
+        default: Hund
+        options:
+          values: [Hund, Katze]
+      - name: status
+        label: Vermittlungsstatus
+        type: select
+        required: true
+        default: Beim Verein erfragen
+        options:
+          values: [Beim Verein erfragen, Sucht ein Zuhause, Reserviert, Vermittelt]
+      - name: info
+        label: Kurzangabe
+        type: string
+        description: 'Geschlecht, Geburtsjahr, Größe – z. B. „Rüde · geb. ca. 04/2025“'
+        options:
+          maxlength: 110
+      - name: bio
+        label: Kurzbeschreibung
+        type: text
+        required: true
+        description: 'Ein bis zwei Sätze, erscheinen auf der Karte in der Übersicht.'
+      - name: detail
+        label: Weitere Informationen
+        type: text
+        description: 'Erscheint zusätzlich im geöffneten Profil.'
+      - name: photo
+        label: Foto
+        type: image
+        description: 'Am besten im Querformat und nicht größer als ca. 1–2 MB.'
+        options:
+          media: tierfotos
+      - name: pos
+        label: Bildausschnitt
+        type: string
+        description: 'Optional. Welcher Teil des Fotos sichtbar bleibt, z. B. „50% 30%“ (waagerecht, senkrecht). Leer lassen = Bildmitte.'
+        pattern:
+          regex: '^$|^\d{1,3}(\.\d+)?% \d{1,3}(\.\d+)?%$'
+          message: 'Format: 50% 30%'
+      - name: original
+        label: Link zur Originalanzeige
+        type: string
+        description: 'Optional. Link (https://…) zum Beitrag auf Facebook, Tasso o. Ä.'
+        pattern:
+          regex: '^$|^https://\S+$'
+          message: 'Muss mit https:// beginnen'
+
+  - name: meldungen
+    label: Aktuelles
+    icon: Megaphone01
+    type: file
+    path: inhalte/meldungen.json
+    list:
+      collapsible:
+        collapsed: false
+        summary: '{titel}'
+    fields:
+      - name: titel
+        label: Überschrift
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+        required: true
+      - name: sichtbar
+        label: Auf der Website anzeigen
+        type: boolean
+        default: true
+
+  - name: texte
+    label: Seitentexte
+    icon: TextFont
+    type: file
+    path: inhalte/texte.json
+    operations: false
+    fields:
+      - name: index
+        label: Startseite
+        type: object
+        fields:
+          - { name: einleitung, label: 'Einleitung unter „Ein voller Napf. Jeden Tag.“', type: text }
+      - name: verein
+        label: Über den Verein (verein.html)
+        type: object
+        fields:
+          - { name: einleitung, label: Einleitung, type: text }
+          - { name: anfang-1, label: Wie es begann, type: text }
+          - { name: versorgung-1, label: Ein Platz im Sanctuary, type: text }
+          - { name: team-1, label: Die Teams, type: text }
+          - { name: berichte-1, label: Einblicke in den Alltag, type: text }
+      - name: mithelfen
+        label: Mithelfen (mithelfen.html)
+        type: object
+        fields:
+          - { name: einleitung, label: Einleitung, type: text }
+          - { name: patenschaft-1, label: Futterpatenschaft, type: text }
+          - { name: spenden-1, label: Geld spenden, type: text }
+          - { name: pflegestelle-1, label: 'Pflegestelle werden (Absatz 1)', type: text }
+          - { name: pflegestelle-2, label: 'Pflegestelle werden (Absatz 2)', type: text }
+          - { name: sachspenden-1, label: Sachspenden, type: text }
+          - { name: mitgliedschaft-1, label: Mitglied werden, type: text }
+          - { name: flohmarkt-1, label: Online-Flohmarkt, type: text }
+          - { name: vor-ort-1, label: Vor Ort mithelfen, type: text }
+      - name: fragen
+        label: Häufige Fragen (fragen.html)
+        type: object
+        fields:
+          - { name: einleitung, label: Einleitung, type: text }
