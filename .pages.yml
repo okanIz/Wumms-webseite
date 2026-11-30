@@ -154,3 +154,8 @@ content:
         type: object
         fields:
           - { name: einleitung, label: Einleitung, type: text }
+      - name: unsere-arbeit
+        label: Unsere Arbeit (unsere-arbeit.html)
+        type: object
+        fields:
+          - { name: vermittelt, label: 'Zahl über der Galerie „Sie haben ein Zuhause gefunden“', type: string, description: 'z. B. 152 oder „über 150“' }

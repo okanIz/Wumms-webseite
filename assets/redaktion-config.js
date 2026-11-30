@@ -24,5 +24,8 @@ window.wumiTextfelder={
  },
  "fragen": {
   "einleitung": ".reading-head>p:last-child"
+ },
+ "unsere-arbeit": {
+  "vermittelt": "#vermittelt-zahl"
  }
 };
