@@ -102,7 +102,7 @@ function animalProfile(a){
 function shareUrl(a){
  const privatePreview = location.hostname==='localhost'||location.protocol==='file:' || location.hostname==='127.0.0.1';
  if(privatePreview){
-  try {const url=new URL(a.original); if(['www.facebook.com','facebook.com','shelta.tasso.net','www.help-dogs.org'].includes(url.hostname)&&url.protocol==='https:')return url.href}catch{}
+  try {const url=new URL(a.original); if(['www.facebook.com','facebook.com','shelta.tasso.net'].includes(url.hostname)&&url.protocol==='https:')return url.href}catch{}
  }
  return linkFor({tier:a.id});
 }
