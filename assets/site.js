@@ -1,6 +1,5 @@
 'use strict';
 const animals = JSON.parse(document.querySelector('#tierdaten').textContent);
-const official = '';
 const mailbox = 'info@was-deutschland.com';
 const panel = document.querySelector('#panel');
 const content = document.querySelector('#panelbody');
@@ -110,7 +109,7 @@ const banks={
  ro:{label:'Rumänischer Verein',name:'Asociatia Wumis Animal Sanctuary',bank:'Raiffeisenbank Oltenita',iban:'RO30RZBR0000060021045458',bic:'RZBRROBU',paypal:'wumisanimalsanctuary@gmail.com'}
 };
 function donation(){
- return frame('Geldspende','Einmalig spenden','<p>Deine Spende hilft bei Futter, Tierarztbesuchen und dem laufenden Betrieb des Tierheims.</p><label>Wem möchtest du spenden?<select id="recipient"><option value="de">Dem deutschen Verein</option><option value="ro">Direkt dem Verein in Rumänien</option></select></label><div id="payments"></div><div class="utility"><a class="under" href="'+official+'/sachspenden-und-geldspenden">Angaben auf der Vereinsseite</a></div>');
+ return frame('Geldspende','Einmalig spenden','<p>Deine Spende hilft bei Futter, Tierarztbesuchen und dem laufenden Betrieb des Tierheims.</p><label>Wem möchtest du spenden?<select id="recipient"><option value="de">Dem deutschen Verein</option><option value="ro">Direkt dem Verein in Rumänien</option></select></label><div id="payments"></div><div class="utility"><a class="under" href="sachspenden-und-geldspenden.html">Angaben auf der Vereinsseite</a></div>');
 }
 function paymentMethods(){
  const bank=banks[document.querySelector('#recipient').value];
@@ -132,7 +131,7 @@ function inquiry(mode,selected,params){
  if(sponsor){
   body+='<label>Für welches Tier?<select name="animal">'+options.map(([id,name])=>'<option value="'+escapeHtml(id)+'"'+(id===named?' selected':'')+'>'+escapeHtml(name)+'</option>').join('')+'</select></label><label id="idfield" hidden>Name oder Tiernummer<input name="number" maxlength="80"></label><fieldset><legend>Art der Patenschaft</legend>'+[['voll','25 € monatlich'],['geteilt','Patenschaft teilen']].map(([v,l])=>'<label class="radio"><input type="radio" name="kind" value="'+v+'" '+(v===fieldMode?'checked':'')+'> '+l+'</label>').join('')+'</fieldset>';
  }
- body+='<label>Dein Name <span class="fieldhint">(optional)</span><input name="visitor" autocomplete="name" maxlength="80"></label><label>Deine Nachricht <span class="fieldhint">(optional)</span><textarea name="message" rows="2" maxlength="1200"></textarea></label><div class="sendways"><button class="btn" type="submit" value="email">'+icon('mail')+' Per E-Mail</button><button class="btn alt" type="submit" value="whatsapp">Per WhatsApp</button></div><p class="note">Die Anfrage öffnet sich als Entwurf in der gewählten App. Dort kannst du sie prüfen und an das Vereinsteam senden.</p></form><div class="utility"><button class="textbtn" data-copy="inquiry">Anfragetext kopieren</button><a class="under" href="'+official+'/kontakt">Kontaktformular des Vereins</a></div>'+feedback;
+ body+='<label>Dein Name <span class="fieldhint">(optional)</span><input name="visitor" autocomplete="name" maxlength="80"></label><label>Deine Nachricht <span class="fieldhint">(optional)</span><textarea name="message" rows="2" maxlength="1200"></textarea></label><div class="sendways"><button class="btn" type="submit" value="email">'+icon('mail')+' Per E-Mail</button><button class="btn alt" type="submit" value="whatsapp">Per WhatsApp</button></div><p class="note">Die Anfrage öffnet sich als Entwurf in der gewählten App. Dort kannst du sie prüfen und an das Vereinsteam senden.</p></form><div class="utility"><button class="textbtn" data-copy="inquiry">Anfragetext kopieren</button><a class="under" href="kontakt.html">Kontakt zum Verein</a></div>'+feedback;
  return frame(sponsor?'Futterpatenschaft':'Vermittlung',sponsor?'Futterpate werden':'Adoption von '+escapeHtml(selected.name),body);
 }
 function messageFor(form){
