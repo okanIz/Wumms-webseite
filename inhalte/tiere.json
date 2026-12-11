@@ -19,6 +19,7 @@
     "bio": "Kaum setzt sich jemand hin, legt Bruno eine Pfote auf dessen Bein.",
     "detail": "Bruno kommt im Tierheim mit anderen Hunden aus. Zum Fressen braucht er einen eigenen Platz. Das Team informiert über die Behandlung seiner Ohren.",
     "photo": "assets/tiere/bruno.webp",
+    "pos": "30% 50%",
     "original": "https://www.facebook.com/photo?fbid=1563314409169234&set=pcb.1563315415835800&locale=de_DE"
   },
   {
@@ -30,6 +31,7 @@
     "bio": "Tim sucht die Nähe von Menschen. In seiner Fotocollage zeigt ihn der Verein draußen im Gras.",
     "detail": "Laut Steckbrief ist Tim ein Rüde in Größe S–M. Wie er zu deinem Alltag passt, besprichst du mit dem Team.",
     "photo": "assets/tiere/tim.webp",
+    "ganz": true,
     "original": "https://www.facebook.com/photo?fbid=1248795430705872&set=a.366535862265171&locale=de_DE"
   },
   {
@@ -41,6 +43,7 @@
     "bio": "Die kleine Lotta sitzt auf ihrem Vereinsfoto auf dem Arm und schaut sich um.",
     "detail": "Der Verein beschreibt Lotta als kleine Hündin. Weitere Informationen über sie bekommst du im persönlichen Gespräch.",
     "photo": "assets/tiere/lotta.webp",
+    "ganz": true,
     "original": "https://www.facebook.com/photo?fbid=1248790170706398&set=a.366535862265171&locale=de_DE"
   },
   {
@@ -52,6 +55,7 @@
     "bio": "Das Team fand Wuschel auf der Straße. Der wuschelige Rüde sucht gern die Gesellschaft von Menschen.",
     "detail": "Wumi’s beschreibt ihn als freundlich und zugewandt.",
     "photo": "assets/tiere/wuschel.webp",
+    "ganz": true,
     "original": "https://www.facebook.com/photo/?fbid=1248783437373738&set=a.366535862265171&locale=de_DE"
   },
   {
@@ -63,6 +67,7 @@
     "bio": "Sam ist ein freundlicher Rüde, der im Tierheim gut mit anderen Hunden auskommt.",
     "detail": "Nach einem Angriff anderer Hunde hat sich Sam laut Verein erholt. Auch in der Nähe von Katzen wirkt er entspannt.",
     "photo": "assets/tiere/sam.webp",
+    "pos": "50% 20%",
     "original": "https://fb.watch/EYIENAVhZa/"
   },
   {
@@ -74,6 +79,7 @@
     "bio": "Amy sucht sich gern jemanden zum Kuscheln.",
     "detail": "Wer mehr über die Hündin und ihren Alltag wissen möchte, kann das Vermittlungsteam direkt nach Amy fragen.",
     "photo": "assets/tiere/amy-vermittlung.webp",
+    "ganz": true,
     "original": "https://www.facebook.com/photo?fbid=1247137514204997&set=a.366535862265171&locale=de_DE"
   },
   {
@@ -85,6 +91,7 @@
     "bio": "Jacky spielt gern und erkundet neugierig ihre Umgebung.",
     "detail": "Nach überstandener Parvovirose konnte sie die Quarantäne verlassen. Das Team erlebt sie im Kontakt mit anderen Hunden als unkompliziert.",
     "photo": "assets/tiere/jacky.webp",
+    "pos": "50% 3%",
     "original": "https://fb.watch/EYIeSyo40S/"
   },
   {
@@ -96,6 +103,7 @@
     "bio": "Tina und Bibi sind Schwestern. Für Tina wäre auch ein gemeinsames Zuhause mit Bibi möglich.",
     "detail": "Wer beide aufnehmen möchte, kann das in der Anfrage angeben.",
     "photo": "assets/tiere/tina.webp",
+    "ganz": true,
     "original": "https://www.facebook.com/photo?fbid=1247073864211362&set=a.366535862265171&locale=de_DE"
   },
   {
@@ -107,6 +115,7 @@
     "bio": "Wumi fand Crusoe im Schnee neben einer Straße. Der verletzte Hinterlauf ist laut Verein verheilt.",
     "detail": "Der Rüde versteht sich mit anderen Hunden. Ein Zuhause mit Garten wäre der Wunsch des Vereins.",
     "photo": "assets/tiere/crusoe.webp",
+    "pos": "50% 49%",
     "original": "https://www.facebook.com/photo?fbid=1246085930976822&set=pcb.1246089094309839&locale=de_DE"
   },
   {
@@ -118,6 +127,7 @@
     "bio": "Bibi genießt es, wenn sich jemand Zeit zum Kuscheln nimmt.",
     "detail": "Für Tinas Schwester wünscht sich das Team einen eingezäunten Garten. Die Schwestern könnten auch gemeinsam einziehen.",
     "photo": "assets/tiere/bibi.webp",
+    "pos": "50% 72%",
     "original": "https://www.facebook.com/photo?fbid=1246074860977929&set=pcb.1246077960977619&locale=de_DE"
   },
   {
@@ -129,6 +139,7 @@
     "bio": "Klara ist gern dicht bei ihren Menschen. Im Sanctuary erlebt das Team sie als verspielt und anhänglich.",
     "detail": "Die Hündin wurde nahe einem Dorf ausgesetzt. Im Zusammenleben mit den anderen Hunden zeigt sie sich friedlich.",
     "photo": "assets/tiere/klara.webp",
+    "pos": "50% 92%",
     "original": "https://www.facebook.com/reel/1008339038920923?locale=de_DE"
   },
   {
@@ -140,6 +151,7 @@
     "bio": "Als Wumi Bella auf einem Feldweg fand, kam die kleine Hündin sofort auf ihn zu.",
     "detail": "Menschen gegenüber zeigt sie sich zutraulich. Der Verein berichtet von guten Begegnungen mit Kindern. Wie sie mit Katzen zurechtkommt, ist offen.",
     "photo": "assets/tiere/bella.webp",
+    "pos": "50% 42%",
     "original": "https://www.facebook.com/photo/?fbid=1431010262399650&set=pcb.1431013292399347&locale=de_DE"
   },
   {
@@ -151,6 +163,7 @@
     "bio": "Saari genießt Zuwendung. Der Alltag im Zwinger fällt der ehemaligen Straßenhündin schwer.",
     "detail": "Im Team wird sie als anhänglich und verschmust beschrieben.",
     "photo": "assets/tiere/saari.webp",
+    "ganz": true,
     "original": "https://www.facebook.com/photo?fbid=1247170190868396&set=a.366535862265171&locale=de_DE"
   },
   {
@@ -162,6 +175,7 @@
     "bio": "Früher kam Mali regelmäßig zu Wumis Auto, wenn er heimkam. Heute beschreibt er sie als zutraulich und verspielt.",
     "detail": "Der Verein führt Mali auf einer Pflegestelle in Deutschland. Mit Hunden und Kindern hat sie gute Erfahrungen gemacht. Das Team hilft bei Fragen zum Kennenlernen.",
     "photo": "assets/tiere/mali.webp",
+    "pos": "50% 16%",
     "original": "https://www.facebook.com/photo?fbid=1430977942402882&set=pcb.1430990585734951&locale=de_DE"
   },
   {
@@ -173,6 +187,7 @@
     "bio": "Vulpita wird vom Verein auch auf dem TASSO-Vermittlungsportal vorgestellt.",
     "detail": "Der Verein gibt ihre Größe als mittelgroß an. Im Originalprofil findest du weitere Angaben.",
     "photo": "assets/tiere/vulpita.webp",
+    "pos": "50% 34%",
     "original": "https://shelta.tasso.net/Hund/676330/VULPITA"
   },
   {
@@ -184,6 +199,7 @@
     "bio": "Mit seinem hellen Fell ist Mutu auf seinem Vereinsfoto gut zu erkennen.",
     "detail": "Der Verein erwartet, dass Mutu ausgewachsen etwa mittelgroß wird.",
     "photo": "assets/tiere/mutu.webp",
+    "pos": "100% 50%",
     "original": "https://shelta.tasso.net/Hund/676328/MUTU"
   },
   {
@@ -195,6 +211,7 @@
     "bio": "Diese Happy beschreibt das Team als gelassene Hündin. Im Sanctuary hat sie mit drei anderen Hunden zusammengelebt.",
     "detail": "Wie sie auf Kinder und Katzen reagiert, kann das Team mit dir besprechen.",
     "photo": "assets/tiere/happy-2022.webp",
+    "pos": "50% 33%",
     "original": "https://www.facebook.com/photo?fbid=1426024399564903&set=pcb.1426025886231421&locale=de_DE"
   },
   {
@@ -217,6 +234,7 @@
     "bio": "Tami kennt das Zusammensein mit anderen Hunden und kommt laut Team gut mit ihnen aus.",
     "detail": "Wenn Kinder oder Katzen in deinem Haushalt leben, sprich das bei der Anfrage an.",
     "photo": "assets/tiere/tami.webp",
+    "pos": "50% 18%",
     "original": "https://www.facebook.com/photo?fbid=1425993769567966&set=a.560791082754910&locale=de_DE"
   },
   {
@@ -228,6 +246,7 @@
     "bio": "Balou sucht gern Körperkontakt. Mit Hunden und Katzen kommt der kleine Rüde laut Team zurecht.",
     "detail": "Ein bereits geplanter Einzug fiel aus persönlichen Gründen der Familie aus. Der Verein stellt Balou deshalb weiter vor.",
     "photo": "assets/tiere/balou.webp",
+    "pos": "10% 50%",
     "original": "https://www.facebook.com/reel/1349858386964800?locale=de_DE"
   },
   {
@@ -239,7 +258,7 @@
     "bio": "Struppi wurde mit einer Halsverletzung auf der Straße gefunden. Heute kennt das Team ihn als kleinen Hund, der sich gerne kraulen lässt.",
     "detail": "Im Tierheim kommt er mit anderen Hunden gut zurecht. Das Team erklärt dir den aktuellen Stand seiner Versorgung.",
     "photo": "assets/tiere/struppi.webp",
-    "pos": "50% 58%",
+    "pos": "50% 56%",
     "original": "https://www.facebook.com/reel/925039279926796"
   },
   {
@@ -263,6 +282,7 @@
     "bio": "Paw wurde mit einer gebrochenen Vorderpfote gefunden. Sie ist kontaktfreudig und geht neugierig auf ihre Umgebung zu.",
     "detail": "Das Team kennt positive Begegnungen mit Hunden und Kindern. Für Paw kann es sich Menschen vorstellen, die gern mit ihrem Hund aktiv sind.",
     "photo": "assets/tiere/paw.webp",
+    "pos": "50% 4%",
     "original": "https://www.facebook.com/reel/1597714511317817/?s=single_unit&locale=de_DE"
   },
   {
@@ -274,6 +294,7 @@
     "bio": "Eines der beiden Geschwister ist blind und orientiert sich am anderen, das auf einem Auge sieht.",
     "detail": "Der Verein wünscht sich für beide gemeinsam ein Zuhause in Wohnungshaltung. Sie wurden mit ihrer Mutter in Bukarest gefunden.",
     "photo": "assets/tiere/honey-und-moon.webp",
+    "pos": "30% 50%",
     "original": "https://drive.google.com/drive/folders/1qTfEKxkdZU5bPbMFszrrmyMBeNHsA_cb?usp=drive_link"
   },
   {
@@ -285,6 +306,7 @@
     "bio": "Ein Mitarbeiter entdeckte Charly unter einem Auto. Inzwischen beschreibt ihn das Team als großen, verspielten Rüden.",
     "detail": "Mit den Hunden im Sanctuary kommt er gut aus. Ob er zu einem vorhandenen Hund passt, bespricht der Verein mit dir.",
     "photo": "assets/tiere/charly.webp",
+    "pos": "50% 18%",
     "original": "https://www.facebook.com/profile/100064720687766/search/?q=charly&locale=de_DE"
   },
   {
@@ -296,6 +318,7 @@
     "bio": "Jimmys Mutter kam ins Sanctuary, kurz bevor dort ihre drei Welpen geboren wurden. Jimmy ist einer von ihnen.",
     "detail": "Der Verein nennt den 26. August 2025 als Geburtstag und erwartet, dass Jimmy klein bleibt.",
     "photo": "assets/tiere/jimmy.webp",
+    "pos": "50% 25%",
     "original": "https://www.facebook.com/profile/100064720687766/search/?q=jimmy&locale=de_DE"
   },
   {
@@ -307,6 +330,7 @@
     "bio": "Reko hat früher an der Kette gelebt. Im Sanctuary kommt er mit den anderen Hunden gut zurecht.",
     "detail": "Bei Kindern gab es unterschiedliche Einschätzungen. Mit Wumis Kindern hatte er gute Erfahrungen. Das Team berät dich dazu.",
     "photo": "assets/tiere/reko.webp",
+    "pos": "50% 30%",
     "original": "https://www.facebook.com/profile/100064720687766/search/?q=reko&locale=de_DE"
   },
   {
@@ -318,6 +342,7 @@
     "bio": "Prince spielt gern und hat im Sanctuary schon Kontakt zu einem Kind gehabt.",
     "detail": "Der Verein stellt ihn zusammen mit Gretel vor und schätzt beide als kleinbleibend ein.",
     "photo": "assets/tiere/prince.webp",
+    "pos": "50% 47%",
     "original": "https://www.facebook.com/profile/100064720687766/search/?q=gretel&locale=de_DE"
   },
   {
@@ -329,6 +354,7 @@
     "bio": "Gretel kennt es, mit Menschen zu spielen und sich von einem Kind streicheln zu lassen.",
     "detail": "Wie Prince wurde sie Anfang Mai 2025 geboren. Der Verein erwartet, dass sie klein bleibt.",
     "photo": "assets/tiere/gretel.webp",
+    "pos": "50% 45%",
     "original": "https://www.facebook.com/byMichaelWunderling/videos/1138489788309608?locale=de_DE"
   },
   {
@@ -340,6 +366,7 @@
     "bio": "Bobi kam aus einem öffentlichen Tierheim über einen Helfer zu Wumi. Er genießt es, gestreichelt zu werden.",
     "detail": "Das Team berichtet von guten Begegnungen mit Kindern und Hunden. Zu Katzen liegt im Steckbrief keine Einschätzung vor.",
     "photo": "assets/tiere/bobi.webp",
+    "pos": "50% 35%",
     "original": "https://www.facebook.com/photo/?fbid=1176200041214008&set=a.956324476534900"
   },
   {
@@ -351,6 +378,7 @@
     "bio": "Kurz vor Weihnachten 2024 stand Rio vor dem Sanctuary. Heute erlebt ihn Wumi als menschenbezogenen, verschmusten Hund.",
     "detail": "Laut Verein ist Rio ungefähr so groß wie ein Schäferhund. Er hat gute Erfahrungen mit Kindern gemacht.",
     "photo": "assets/tiere/rio.webp",
+    "pos": "50% 49%",
     "original": "https://www.facebook.com/photo?fbid=1172422344925111&set=a.956331783200836"
   },
   {
@@ -362,6 +390,7 @@
     "bio": "Bello wurde in der Stadt auf der Straße gefunden. Er sucht die Nähe von Menschen und kommt mit Hunden zurecht.",
     "detail": "Der Verein beschreibt ihn als klein und nennt in seinem Steckbrief ein Gewicht von ungefähr sieben Kilogramm.",
     "photo": "assets/tiere/bello.webp",
+    "pos": "50% 12%",
     "original": "https://www.facebook.com/photo?fbid=1029890259178321&set=pcb.1029891702511510"
   },
   {
@@ -373,6 +402,7 @@
     "bio": "Maja kam mit ihrem Bruder Willi zum Verein. Das Team vermutet in ihr einen rumänischen Hirtenhund-Mix.",
     "detail": "Ein eingezäuntes Grundstück oder ein Hof wären nach Einschätzung des Vereins passend. Das Team berät zu möglichem Wachverhalten und ihrem Platzbedarf.",
     "photo": "assets/tiere/maja.webp",
+    "pos": "50% 54%",
     "original": "https://www.facebook.com/photo?fbid=999045312262816&set=a.956331783200836"
   },
   {
@@ -384,6 +414,7 @@
     "bio": "Diese Happy ist laut Steckbrief klein und verschmust. Sie kennt den Umgang mit Kindern.",
     "detail": "Das Team beschreibt auch das Miteinander mit anderen Hunden als unkompliziert.",
     "photo": "assets/tiere/happy-2021.webp",
+    "pos": "50% 54%",
     "original": "https://www.facebook.com/photo?fbid=997491165751564&set=pcb.997493232418024"
   },
   {
@@ -395,6 +426,7 @@
     "bio": "Congo kam auf der Straße zur Welt. Der Verein beschreibt ihn als verspielt und verschmust.",
     "detail": "Mit anderen Hunden findet er sich laut Team gut zurecht. Im Steckbrief wird seine erwartete Größe mit L angegeben.",
     "photo": "assets/tiere/congo.webp",
+    "pos": "50% 22%",
     "original": "https://www.facebook.com/photo/?fbid=896782272489121&set=a.896774462489902"
   },
   {
@@ -406,6 +438,7 @@
     "bio": "Wenn es unruhig wird, hält Harry lieber Abstand. Der große Rüde ist zunächst etwas schüchtern.",
     "detail": "Das Team sieht ihn am ehesten als Einzelhund. Ein ruhiger, zurückhaltender Zweithund könnte ebenfalls passen.",
     "photo": "assets/tiere/harry.webp",
+    "pos": "50% 47%",
     "original": "https://www.facebook.com/photo/?fbid=912765227557492&set=a.896774462489902"
   },
   {
@@ -417,6 +450,7 @@
     "bio": "Lisa wurde mit ihren Geschwistern vor dem Sanctuary ausgesetzt und vom Team aufgenommen.",
     "detail": "Für Fragen zu ihrem heutigen Alltag und einem passenden Zuhause kannst du das Team direkt nach Lisa fragen.",
     "photo": "assets/tiere/lisa.webp",
+    "pos": "50% 16%",
     "original": "https://www.facebook.com/photo/?fbid=898022939031721&set=a.896774462489902"
   },
   {
@@ -428,6 +462,7 @@
     "bio": "Zora hat im Sanctuary laut Steckbrief gute Erfahrungen mit Hunden, Katzen und Kindern gemacht.",
     "detail": "Der Verein erwartet bei ihr höchstens eine mittlere Endgröße.",
     "photo": "assets/tiere/zora.webp",
+    "pos": "50% 39%",
     "original": "https://www.facebook.com/photo?fbid=897946782372670&set=a.896774462489902"
   },
   {
@@ -450,6 +485,7 @@
     "bio": "Coco sucht von sich aus Nähe und lässt sich gern streicheln.",
     "detail": "Die Kätzin ist laut Verein kastriert. Das Team gibt dir Auskunft über eine mögliche Aufnahme.",
     "photo": "assets/tiere/coco.webp",
+    "pos": "50% 35%",
     "original": "https://www.facebook.com/photo?fbid=897897049044310&set=a.896774462489902"
   },
   {
@@ -461,6 +497,7 @@
     "bio": "Hope spielt gerne, sucht Streicheleinheiten und kommt im Tierheim mit anderen Hunden gut aus.",
     "detail": "In ihrem Steckbrief gibt der Verein ihr Gewicht mit etwa zehn Kilogramm an.",
     "photo": "assets/tiere/hope.webp",
+    "pos": "50% 60%",
     "original": "https://www.facebook.com/photo/?fbid=896783092489039&set=a.896774462489902"
   },
   {
@@ -472,6 +509,7 @@
     "bio": "Finnie braucht anfangs etwas Zeit, um Vertrauen zu fassen. Kennt sie jemanden, spielt und kuschelt sie gern.",
     "detail": "Der Verein berichtet von positiven Erfahrungen mit Kindern, Katzen und anderen Hunden.",
     "photo": "assets/tiere/finnie.webp",
+    "pos": "50% 22%",
     "original": "https://www.facebook.com/watch/?v=874888261130464"
   },
   {
@@ -483,7 +521,7 @@
     "bio": "Luena liebt ihr Körbchen. Wird es unter anderen Hunden hektisch, geht sie dem Trubel meist aus dem Weg.",
     "detail": "Ein weiterer Hund im Haushalt ist für sie laut Verein möglich. Sie kann auch als Einzelhund einziehen.",
     "photo": "assets/tiere/luena.webp",
-    "pos": "50% 57%",
+    "pos": "50% 77%",
     "original": "https://www.facebook.com/photo?fbid=510118137906942&set=pcb.510120241240065"
   },
   {
@@ -495,6 +533,7 @@
     "bio": "Lucky ist ein freundlicher Retriever-Typ, der Bewegung und gemeinsame Zeit mit seinen Menschen braucht.",
     "detail": "Er hat laut Verein Erfahrung mit Kindern und anderen Hunden. Seine genaue Rasse ist unbekannt.",
     "photo": "assets/tiere/lucky.webp",
+    "pos": "50% 48%",
     "original": "https://www.facebook.com/photo?fbid=505199058398850&set=pcb.505202805065142"
   }
 ]

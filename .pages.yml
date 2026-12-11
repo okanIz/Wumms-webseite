@@ -74,16 +74,20 @@ content:
       - name: photo
         label: Foto
         type: image
-        description: 'Am besten im Querformat. Große Handyfotos werden nach dem Speichern automatisch verkleinert.'
+        description: 'Hoch- oder Querformat. Im Profil wird das ganze Foto gezeigt und lässt sich im Vollbild öffnen. Große Handyfotos werden nach dem Speichern automatisch verkleinert.'
         options:
           media: tierfotos
       - name: pos
         label: Bildausschnitt
         type: string
-        description: 'Optional. Welcher Teil des Fotos sichtbar bleibt, z. B. „50% 30%“ (waagerecht, senkrecht). Leer lassen = Bildmitte.'
+        description: 'Optional. Welcher Teil des Fotos in der Übersicht sichtbar bleibt, z. B. „50% 30%“ (waagerecht, senkrecht; 0% = oben/links, 100% = unten/rechts). Leer lassen = Mitte, etwas nach oben versetzt.'
         pattern:
           regex: '^$|^\d{1,3}(\.\d+)?% \d{1,3}(\.\d+)?%$'
           message: 'Format: 50% 30%'
+      - name: ganz
+        label: Ganzes Bild zeigen
+        type: boolean
+        description: 'Für Collagen und Plakate mit Text: In der Übersicht wird das komplette Bild gezeigt statt eines Ausschnitts.'
       - name: original
         label: Link zur Originalanzeige
         type: string
