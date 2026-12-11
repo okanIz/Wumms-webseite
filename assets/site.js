@@ -21,8 +21,13 @@ function imageUrl(source) {
 }
 function photo(animal, className = '') {
  if(!animal.photo) return '<div class="no-pet-photo '+className+'">'+icon('paw')+'<span>Foto beim Verein anfragen</span></div>';
- const pos = /^[\d.]+% [\d.]+%$/.test(animal.pos) ? animal.pos : '50% 50%';
- return '<img class="'+className+'" loading="lazy" src="'+escapeHtml(imageUrl(animal.photo))+'" style="object-position:'+pos+'" alt="Foto von '+escapeHtml(animal.name)+'">';
+ const src = escapeHtml(imageUrl(animal.photo));
+ const pos = /^[\d.]+% [\d.]+%$/.test(animal.pos) ? animal.pos : '50% 40%';
+ // Collagen/Plakate (ganz) und das Foto im Profil werden vollständig gezeigt, der Rand bekommt eine unscharfe Kopie des Bildes.
+ const whole = animal.ganz === true || className === 'panelphoto';
+ const img = '<img loading="lazy" src="'+src+'" style="object-position:'+pos+'" alt="Foto von '+escapeHtml(animal.name)+'">';
+ if(className === 'panelphoto') return '<button type="button" class="petphoto ganz panelphoto" data-bild="'+src+'" data-titel="'+escapeHtml(animal.name)+'" style="--foto:url(\''+src+'\')" aria-label="Foto von '+escapeHtml(animal.name)+' groß anzeigen">'+img+'<span class="zoomhint"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke-width="2" stroke-linecap="round"/></svg>Vollbild</span></button>';
+ return '<div class="petphoto'+(whole?' ganz':'')+(className?' '+className:'')+'"'+(whole?' style="--foto:url(\''+src+'\')"':'')+'>'+img+'</div>';
 }
 function linkFor(params) {
  const url = new URL(location.href);
